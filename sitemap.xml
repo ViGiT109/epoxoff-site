@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://epoxoff.ru/</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/hero-tile-work.webp</image:loc>
+      <image:caption>Профессиональная укладка плитки</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/epoxy-scratches-dark-tile.webp</image:loc>
+      <image:caption>Царапины на плитке от неправильной очистки эпоксидной затирки</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/clean-tile-after-removal.webp</image:loc>
+      <image:caption>Чистая плитка после профессионального удаления эпоксидной затирки</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/epoxy-removal-heat-gun.webp</image:loc>
+      <image:caption>Удаление эпоксидной затирки из швов с помощью строительного фена</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/dried-epoxy-on-tile-surface.webp</image:loc>
+      <image:caption>Застывшая эпоксидная затирка на поверхности плитки</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-article.html</loc>
+    <lastmod>2026-04-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/dried-epoxy-on-tile-surface.webp</image:loc>
+      <image:caption>Эпоксидные остатки на поверхности плитки</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/epoxy-removal-heat-gun.webp</image:loc>
+      <image:caption>Удаление эпоксидной затирки из шва с помощью строительного фена и лезвия</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/epoxy-scratches-dark-tile.webp</image:loc>
+      <image:caption>Царапины на тёмной плитке от неправильной очистки эпоксидной затирки</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-removal-guide.html</loc>
+    <lastmod>2026-04-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/epoxy-scratches-dark-tile.webp</image:loc>
+      <image:caption>Царапины на плитке от механической чистки эпоксидной затирки</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://epoxoff.ru/uploads/epoxy-removal-heat-gun.webp</image:loc>
+      <image:caption>Профессиональное удаление эпоксидной затирки строительным феном</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-pros-cons.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-cleaning-methods.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-pricing-nn.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-grouting-price.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-grouting-guide.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-tile-laying-nn.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/epoxy-grouting-nn.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/grouting-nn.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/faq.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/privacy.html</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://epoxoff.ru/rss.xml</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

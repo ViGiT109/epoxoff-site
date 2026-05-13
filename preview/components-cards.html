@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; background: var(--bg-subtle); padding: 24px; display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-start; }
+  .card {
+    background: white;
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    width: 200px;
+    box-shadow: var(--shadow-sm);
+  }
+  .card-dark {
+    background: var(--stone-900);
+    border-color: var(--stone-700);
+  }
+  .card-accent {
+    border-left: 3px solid var(--terra-500);
+    background: white;
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    width: 200px;
+  }
+  .tag {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: var(--radius-md);
+    margin-bottom: 8px;
+  }
+  .tag-terra { background: var(--terra-100); color: var(--terra-600); }
+  .tag-stone { background: var(--stone-150); color: var(--stone-600); }
+  .tag-success { background: #E8F4EC; color: var(--success); }
+</style>
+</head>
+<body>
+  <!-- Default card -->
+  <div class="card">
+    <span class="tag tag-stone">Услуга</span>
+    <h3 style="font-size:15px;font-weight:600;margin-bottom:6px;color:var(--fg-1)">Укладка плитки</h3>
+    <p class="body-sm" style="color:var(--fg-2)">Фартуки, санузлы, балконы. Запил под 45°.</p>
+  </div>
+
+  <!-- Accent card -->
+  <div class="card-accent">
+    <span class="tag tag-terra">Популярно</span>
+    <h3 style="font-size:15px;font-weight:600;margin-bottom:6px;color:var(--fg-1)">Затирка швов</h3>
+    <p class="body-sm" style="color:var(--fg-2)">Цементная и эпоксидная. В одну плоскость с плиткой.</p>
+  </div>
+
+  <!-- Dark card -->
+  <div class="card card-dark">
+    <span class="tag" style="background:var(--stone-700);color:var(--stone-200)">Опыт</span>
+    <h3 style="font-size:15px;font-weight:600;margin-bottom:6px;color:var(--fg-inverse)">6+ лет</h3>
+    <p class="body-sm" style="color:var(--stone-400)">Более 6 лет работы с плиткой любой сложности.</p>
+  </div>
+
+  <!-- Success card -->
+  <div class="card">
+    <span class="tag tag-success">Гарантия</span>
+    <h3 style="font-size:15px;font-weight:600;margin-bottom:6px;color:var(--fg-1)">Чисто и ровно</h3>
+    <p class="body-sm" style="color:var(--fg-2)">Гарантирую видимый результат без налёта и разводов.</p>
+  </div>
+</body>
+</html>

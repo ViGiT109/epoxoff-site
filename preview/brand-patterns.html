@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; background: var(--bg-base); padding: 24px; display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-start; }
+
+  .motif-grid {
+    width: 200px; height: 120px;
+    background-color: var(--stone-900);
+    background-image:
+      linear-gradient(var(--stone-800) 1px, transparent 1px),
+      linear-gradient(90deg, var(--stone-800) 1px, transparent 1px);
+    background-size: 32px 32px;
+    border-radius: var(--radius-sm);
+  }
+  .motif-grid-light {
+    width: 200px; height: 120px;
+    background-color: var(--stone-50);
+    background-image:
+      linear-gradient(var(--stone-200) 1px, transparent 1px),
+      linear-gradient(90deg, var(--stone-200) 1px, transparent 1px);
+    background-size: 32px 32px;
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+  }
+  .motif-tile {
+    width: 200px; height: 120px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 3px;
+    padding: 3px;
+    background: var(--stone-400);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+  }
+  .tile-cell { background: var(--stone-100); }
+  .tile-cell.terra { background: var(--terra-400); }
+  .tile-cell.dark { background: var(--stone-800); }
+
+  .label-row { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); margin-top: 6px; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="motif-grid"></div>
+    <div class="label-row">Grid motif — dark bg</div>
+  </div>
+  <div>
+    <div class="motif-grid-light"></div>
+    <div class="label-row">Grid motif — light bg</div>
+  </div>
+  <div>
+    <div class="motif-tile">
+      <div class="tile-cell"></div><div class="tile-cell"></div><div class="tile-cell terra"></div><div class="tile-cell"></div><div class="tile-cell"></div>
+      <div class="tile-cell dark"></div><div class="tile-cell"></div><div class="tile-cell"></div><div class="tile-cell"></div><div class="tile-cell terra"></div>
+      <div class="tile-cell"></div><div class="tile-cell terra"></div><div class="tile-cell"></div><div class="tile-cell dark"></div><div class="tile-cell"></div>
+    </div>
+    <div class="label-row">Tile accent pattern</div>
+  </div>
+</body>
+</html>

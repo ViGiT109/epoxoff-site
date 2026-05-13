@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Плиточник — Профессиональная укладка плитки</title>
+<link rel="stylesheet" href="../../colors_and_type.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg-base); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+  .site-scroll { height: 100vh; overflow-y: auto; }
+</style>
+</head>
+<body>
+<div class="site-scroll" id="siteScroll">
+  <div id="root"></div>
+</div>
+
+<script type="text/babel" src="Components.jsx"></script>
+<script type="text/babel" src="HeroScreen.jsx"></script>
+<script type="text/babel" src="Screens.jsx"></script>
+
+<script type="text/babel">
+const PAGES = ['hero', 'services', 'about', 'contact'];
+
+function App() {
+  const [activePage, setActivePage] = React.useState(() => {
+    return localStorage.getItem('plitochnik-page') || 'hero';
+  });
+
+  const navigate = (page) => {
+    setActivePage(page);
+    localStorage.setItem('plitochnik-page', page);
+    const el = document.getElementById('siteScroll');
+    if (el) el.scrollTop = 0;
+  };
+
+  // Tweaks state
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "accentColor": "#C4622D",
+    "darkHero": true,
+    "showStats": true
+  }/*EDITMODE-END*/;
+
+  const [tweaks, setTweaks] = React.useState(TWEAK_DEFAULTS);
+  const [tweakOpen, setTweakOpen] = React.useState(false);
+
+  React.useEffect(() => {
+    window.addEventListener('message', e => {
+      if (e.data?.type === '__activate_edit_mode') setTweakOpen(true);
+      if (e.data?.type === '__deactivate_edit_mode') setTweakOpen(false);
+    });
+    window.parent.postMessage({ type: '__edit_mode_available' }, '*');
+  }, []);
+
+  const setTweak = (key, val) => {
+    const next = { ...tweaks, [key]: val };
+    setTweaks(next);
+    window.parent.postMessage({ type: '__edit_mode_set_keys', edits: { [key]: val } }, '*');
+    // Apply accent color live
+    if (key === 'accentColor') {
+      document.documentElement.style.setProperty('--terra-500', val);
+      document.documentElement.style.setProperty('--interactive-default', val);
+      document.documentElement.style.setProperty('--fg-accent', val);
+    }
+  };
+
+  const renderPage = () => {
+    switch (activePage) {
+      case 'hero':     return React.createElement(window.HeroScreen, null);
+      case 'services': return React.createElement(window.ServicesScreen, null);
+      case 'about':    return React.createElement(window.AboutScreen, null);
+      case 'contact':  return React.createElement(window.ContactScreen, null);
+      default:         return React.createElement(window.HeroScreen, null);
+    }
+  };
+
+  return React.createElement(React.Fragment, null,
+    React.createElement(window.Nav, { activePage, onNav: navigate }),
+    renderPage(),
+    activePage !== 'contact' && React.createElement(window.Footer, { onNav: navigate }),
+
+    // Tweaks panel
+    tweakOpen && React.createElement('div', {
+      style: {
+        position: 'fixed', bottom: 24, right: 24, zIndex: 999,
+        background: 'white', border: '1px solid #E0D9CE',
+        borderRadius: 4, padding: '20px 22px', width: 240,
+        boxShadow: '0 8px 24px rgba(28,20,16,0.12)',
+        fontFamily: "'DM Sans', sans-serif",
+      }
+    },
+      React.createElement('div', { style: { fontSize: 11, fontWeight: 600, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#8A7B6B', marginBottom: 16 } }, 'Tweaks'),
+      React.createElement('div', { style: { display: 'flex', flexDirection: 'column', gap: 14 } },
+        React.createElement('div', null,
+          React.createElement('label', { style: { fontSize: 11, color: '#6B5E50', display: 'block', marginBottom: 6 } }, 'Акцентный цвет'),
+          React.createElement('div', { style: { display: 'flex', gap: 8 } },
+            [['#C4622D', 'Терракота'], ['#4A7C59', 'Зелёный'], ['#2D5FA6', 'Синий'], ['#8A4FA6', 'Фиолет']].map(([c, n]) =>
+              React.createElement('div', {
+                key: c, title: n,
+                onClick: () => setTweak('accentColor', c),
+                style: { width: 28, height: 28, background: c, cursor: 'pointer', borderRadius: 2, border: tweaks.accentColor === c ? '2px solid #1C1410' : '2px solid transparent' }
+              })
+            )
+          )
+        ),
+        React.createElement('div', { style: { display: 'flex', justifyContent: 'space-between', alignItems: 'center' } },
+          React.createElement('label', { style: { fontSize: 11, color: '#6B5E50' } }, 'Тёмный герой'),
+          React.createElement('div', {
+            onClick: () => setTweak('darkHero', !tweaks.darkHero),
+            style: { width: 36, height: 20, background: tweaks.darkHero ? tweaks.accentColor : '#E0D9CE', borderRadius: 10, cursor: 'pointer', position: 'relative', transition: 'background 0.2s' }
+          },
+            React.createElement('div', { style: { position: 'absolute', top: 3, left: tweaks.darkHero ? 18 : 3, width: 14, height: 14, background: 'white', borderRadius: '50%', transition: 'left 0.2s' } })
+          )
+        ),
+        React.createElement('div', { style: { display: 'flex', justifyContent: 'space-between', alignItems: 'center' } },
+          React.createElement('label', { style: { fontSize: 11, color: '#6B5E50' } }, 'Статистика'),
+          React.createElement('div', {
+            onClick: () => setTweak('showStats', !tweaks.showStats),
+            style: { width: 36, height: 20, background: tweaks.showStats ? tweaks.accentColor : '#E0D9CE', borderRadius: 10, cursor: 'pointer', position: 'relative', transition: 'background 0.2s' }
+          },
+            React.createElement('div', { style: { position: 'absolute', top: 3, left: tweaks.showStats ? 18 : 3, width: 14, height: 14, background: 'white', borderRadius: '50%', transition: 'left 0.2s' } })
+          )
+        )
+      )
+    )
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(App));
+</script>
+</body>
+</html>

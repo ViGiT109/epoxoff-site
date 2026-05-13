@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<yml_catalog date="2026-05-09 10:00">
+  <shop>
+    <name>Epoxoff — Плиточник Владимир</name>
+    <company>Санин Владимир Борисович</company>
+    <url>https://epoxoff.ru</url>
+    <email>vova.sanin@gmail.com</email>
+    <currencies>
+      <currency id="RUR" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Исполнитель</category>
+      <category id="11" parentId="1">Ремонт и строительство</category>
+      <category id="101" parentId="11">Ремонт квартир и домов</category>
+      <category id="102" parentId="11">Сантехнические работы и отопление</category>
+    </categories>
+    <sets>
+      <set id="s1">
+        <name>Плиточные работы в Нижнем Новгороде</name>
+        <url>https://epoxoff.ru/</url>
+      </set>
+      <set id="s2">
+        <name>Укладка плитки в Нижнем Новгороде</name>
+        <url>https://epoxoff.ru/epoxy-tile-laying-nn.html</url>
+      </set>
+      <set id="s3">
+        <name>Затирка швов в Нижнем Новгороде</name>
+        <url>https://epoxoff.ru/grouting-nn.html</url>
+      </set>
+      <set id="s4">
+        <name>Эпоксидная затирка в Нижнем Новгороде</name>
+        <url>https://epoxoff.ru/epoxy-grouting-nn.html</url>
+      </set>
+      <set id="s5">
+        <name>Удаление эпоксидной затирки в Нижнем Новгороде</name>
+        <url>https://epoxoff.ru/epoxy-removal-guide.html</url>
+      </set>
+    </sets>
+    <offers>
+      <offer id="epoxoff-main">
+        <name>Владимир (Epoxoff)</name>
+        <url>https://epoxoff.ru/</url>
+        <price from="true">100</price>
+        <currencyId>RUR</currencyId>
+        <sales_notes>цена зависит от объёма</sales_notes>
+        <categoryId>101</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://epoxoff.ru/uploads/og-image.webp</picture>
+        <description>Профессиональная укладка плитки, затирка швов (цементная и эпоксидная), удаление эпоксидной затирки. 6+ лет опыта. Нижний Новгород.</description>
+        <adult>false</adult>
+        <expiry>P5Y</expiry>
+        <param name="Рейтинг">0</param>
+        <param name="Число отзывов">0</param>
+        <param name="Годы опыта">6</param>
+        <param name="Регион">Нижний Новгород</param>
+        <param name="Конверсия">3.0</param>
+        <param name="Ссылка на телефон">https://epoxoff.ru/#contacts</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+        <param name="Об исполнителе">Профессиональный плиточник с опытом более 6 лет. Специализация: эпоксидная затирка, удаление эпоксидной затирки, укладка плитки любой сложности.</param>
+      </offer>
+      <offer id="epoxoff-tile-laying">
+        <name>Владимир (Epoxoff)</name>
+        <url>https://epoxoff.ru/epoxy-tile-laying-nn.html</url>
+        <price from="true">100</price>
+        <currencyId>RUR</currencyId>
+        <sales_notes>за пог. метр</sales_notes>
+        <categoryId>101</categoryId>
+        <set-ids>s1,s2</set-ids>
+        <picture>https://epoxoff.ru/uploads/hero-tile-work.webp</picture>
+        <description>Укладка плитки любой сложности: фартуки, санузлы, душевые поддоны, балконы, запил под 45°. Нижний Новгород.</description>
+        <adult>false</adult>
+        <expiry>P5Y</expiry>
+        <param name="Рейтинг">0</param>
+        <param name="Число отзывов">0</param>
+        <param name="Годы опыта">6</param>
+        <param name="Регион">Нижний Новгород</param>
+        <param name="Конверсия">2.5</param>
+        <param name="Ссылка на телефон">https://epoxoff.ru/epoxy-tile-laying-nn.html#contacts</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+        <param name="Об исполнителе">Профессиональная укладка плитки. Работаю один, без посредников. Гарантия на работу.</param>
+      </offer>
+      <offer id="epoxoff-grouting">
+        <name>Владимир (Epoxoff)</name>
+        <url>https://epoxoff.ru/grouting-nn.html</url>
+        <price from="true">100</price>
+        <currencyId>RUR</currencyId>
+        <sales_notes>за пог. метр, цементная затирка</sales_notes>
+        <categoryId>101</categoryId>
+        <set-ids>s1,s3</set-ids>
+        <picture>https://epoxoff.ru/uploads/og-image.webp</picture>
+        <description>Затирка швов цементной и эпоксидной затиркой, восстановление швов, flush grouting (в одну плоскость). Нижний Новгород.</description>
+        <adult>false</adult>
+        <expiry>P5Y</expiry>
+        <param name="Рейтинг">0</param>
+        <param name="Число отзывов">0</param>
+        <param name="Годы опыта">6</param>
+        <param name="Регион">Нижний Новгород</param>
+        <param name="Конверсия">2.8</param>
+        <param name="Ссылка на телефон">https://epoxoff.ru/grouting-nn.html#contacts</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+        <param name="Об исполнителе">Качественная затирка швов: цементная и эпоксидная. Работаю с материалами Litokol, Mapei, Kerakoll.</param>
+      </offer>
+      <offer id="epoxoff-epoxy-grouting">
+        <name>Владимир (Epoxoff)</name>
+        <url>https://epoxoff.ru/epoxy-grouting-nn.html</url>
+        <price from="true">250</price>
+        <currencyId>RUR</currencyId>
+        <sales_notes>за пог. метр, эпоксидная затирка</sales_notes>
+        <categoryId>101</categoryId>
+        <set-ids>s1,s4</set-ids>
+        <picture>https://epoxoff.ru/uploads/og-image.webp</picture>
+        <description>Эпоксидная затирка швов в Нижнем Новгороде. Влагостойкая, не желтеет, не впитывает грязь. Техника скотча и двухэтапной замывки.</description>
+        <adult>false</adult>
+        <expiry>P5Y</expiry>
+        <param name="Рейтинг">0</param>
+        <param name="Число отзывов">0</param>
+        <param name="Годы опыта">6</param>
+        <param name="Регион">Нижний Новгород</param>
+        <param name="Конверсия">3.5</param>
+        <param name="Ссылка на телефон">https://epoxoff.ru/epoxy-grouting-nn.html#contacts</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+        <param name="Об исполнителе">Эпоксидная затирка — моя специализация. Чистые швы без разводов, правильная геометрия.</param>
+      </offer>
+      <offer id="epoxoff-epoxy-removal">
+        <name>Владимир (Epoxoff)</name>
+        <url>https://epoxoff.ru/epoxy-removal-guide.html</url>
+        <price from="true">300</price>
+        <currencyId>RUR</currencyId>
+        <sales_notes>за пог. метр, удаление из швов</sales_notes>
+        <categoryId>101</categoryId>
+        <set-ids>s1,s5</set-ids>
+        <picture>https://epoxoff.ru/uploads/epoxy-removal-heat-gun.webp</picture>
+        <description>Профессиональное удаление эпоксидной затирки: свежая (до 24 ч) и застарелая. Без царапин и химических повреждений плитки. Нижний Новгород.</description>
+        <adult>false</adult>
+        <expiry>P5Y</expiry>
+        <param name="Рейтинг">0</param>
+        <param name="Число отзывов">0</param>
+        <param name="Годы опыта">6</param>
+        <param name="Регион">Нижний Новгород</param>
+        <param name="Конверсия">4.0</param>
+        <param name="Ссылка на телефон">https://epoxoff.ru/epoxy-removal-guide.html#contacts</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+        <param name="Об исполнителе">Ключевая специализация: удаление эпоксидной затирки. Безопасные методы, без повреждения плитки. Редкая услуга в Нижнем Новгороде.</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

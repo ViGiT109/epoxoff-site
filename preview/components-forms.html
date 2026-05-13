@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; background: var(--bg-base); padding: 24px; display: flex; gap: 24px; flex-wrap: wrap; align-items: flex-start; }
+  .group { display: flex; flex-direction: column; gap: 10px; }
+  .label-row { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); letter-spacing: 0.05em; margin-bottom: 2px; }
+  .field {
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    color: var(--fg-1);
+    background: white;
+    border: 1.5px solid var(--border-default);
+    border-radius: var(--radius-sm);
+    padding: 10px 13px;
+    width: 220px;
+    outline: none;
+    transition: border-color var(--transition-fast);
+  }
+  .field:focus { border-color: var(--terra-500); }
+  .field.error { border-color: var(--error); }
+  .field.filled { border-color: var(--stone-400); }
+  .field::placeholder { color: var(--fg-3); }
+  .helper { font-size: 11px; color: var(--fg-3); }
+  .helper.err { color: var(--error); }
+
+  textarea.field { resize: vertical; min-height: 80px; }
+
+  .tag {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 3px 10px;
+    font-family: var(--font-body);
+    font-size: 11px; font-weight: 500;
+    border-radius: var(--radius-md);
+  }
+  .tag-terra { background: var(--terra-100); color: var(--terra-600); }
+  .tag-stone { background: var(--stone-150); color: var(--stone-600); }
+  .tag-success { background: #E8F4EC; color: var(--success); }
+  .tag-warning { background: #FBF0DC; color: #8A5A00; }
+</style>
+</head>
+<body>
+  <div class="group">
+    <div class="label-row">INPUTS</div>
+    <div>
+      <input class="field" placeholder="Ваше имя" />
+      <div class="helper">Default</div>
+    </div>
+    <div>
+      <input class="field filled" value="Александр" />
+      <div class="helper">Filled</div>
+    </div>
+    <div>
+      <input class="field error" value="Некорректный номер" />
+      <div class="helper err">Введите правильный номер телефона</div>
+    </div>
+    <div>
+      <textarea class="field" placeholder="Опишите задачу..."></textarea>
+      <div class="helper">Textarea</div>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="label-row">BADGES / TAGS</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <span class="tag tag-terra">Укладка</span>
+      <span class="tag tag-stone">Затирка</span>
+      <span class="tag tag-success">Готово</span>
+      <span class="tag tag-warning">6+ лет</span>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">
+      <span class="tag" style="background:var(--stone-900);color:var(--stone-50)">Мастер</span>
+      <span class="tag" style="background:var(--terra-500);color:white">Популярно</span>
+      <span class="tag" style="border:1.5px solid var(--border-strong);color:var(--fg-2)">Санузел</span>
+    </div>
+  </div>
+</body>
+</html>

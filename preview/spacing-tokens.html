@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; background: var(--bg-base); padding: 24px; display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-start; }
+  .group { background: white; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 16px; min-width: 180px; flex: 1; }
+  .title { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); margin-bottom: 12px; letter-spacing: 0.05em; }
+  .scale { display: flex; flex-direction: column; gap: 4px; }
+  .step { display: flex; align-items: center; gap: 8px; }
+  .bar { background: var(--terra-400); height: 8px; border-radius: 1px; }
+  .label-step { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); width: 42px; flex-shrink: 0; }
+</style>
+</head>
+<body>
+  <div class="group">
+    <div class="title">SPACING SCALE</div>
+    <div class="scale">
+      <div class="step"><div class="label-step">space-1</div><div class="bar" style="width:4px"></div><span style="font-size:10px;color:var(--fg-3)">4px</span></div>
+      <div class="step"><div class="label-step">space-2</div><div class="bar" style="width:8px"></div><span style="font-size:10px;color:var(--fg-3)">8px</span></div>
+      <div class="step"><div class="label-step">space-3</div><div class="bar" style="width:12px"></div><span style="font-size:10px;color:var(--fg-3)">12px</span></div>
+      <div class="step"><div class="label-step">space-4</div><div class="bar" style="width:16px"></div><span style="font-size:10px;color:var(--fg-3)">16px</span></div>
+      <div class="step"><div class="label-step">space-6</div><div class="bar" style="width:24px"></div><span style="font-size:10px;color:var(--fg-3)">24px</span></div>
+      <div class="step"><div class="label-step">space-8</div><div class="bar" style="width:32px"></div><span style="font-size:10px;color:var(--fg-3)">32px</span></div>
+      <div class="step"><div class="label-step">space-12</div><div class="bar" style="width:48px"></div><span style="font-size:10px;color:var(--fg-3)">48px</span></div>
+      <div class="step"><div class="label-step">space-16</div><div class="bar" style="width:64px"></div><span style="font-size:10px;color:var(--fg-3)">64px</span></div>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="title">BORDER RADIUS</div>
+    <div class="scale" style="gap:10px">
+      <div class="step"><div style="width:36px;height:36px;background:var(--stone-200);border-radius:0px;flex-shrink:0"></div><div><div style="font-size:11px;font-weight:500;color:var(--fg-1)">none — 0px</div><div style="font-size:10px;color:var(--fg-3)">default for cards/buttons</div></div></div>
+      <div class="step"><div style="width:36px;height:36px;background:var(--stone-200);border-radius:2px;flex-shrink:0"></div><div><div style="font-size:11px;font-weight:500;color:var(--fg-1)">sm — 2px</div><div style="font-size:10px;color:var(--fg-3)">subtle rounding</div></div></div>
+      <div class="step"><div style="width:36px;height:36px;background:var(--stone-200);border-radius:4px;flex-shrink:0"></div><div><div style="font-size:11px;font-weight:500;color:var(--fg-1)">md — 4px</div><div style="font-size:10px;color:var(--fg-3)">badges, tags</div></div></div>
+      <div class="step"><div style="width:36px;height:36px;background:var(--stone-200);border-radius:999px;flex-shrink:0"></div><div><div style="font-size:11px;font-weight:500;color:var(--fg-1)">pill — 999px</div><div style="font-size:10px;color:var(--fg-3)">chips, avatars</div></div></div>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="title">ELEVATION / SHADOW</div>
+    <div class="scale" style="gap:12px">
+      <div style="background:white;padding:12px 14px;box-shadow:none;border:1px solid var(--border-default);border-radius:2px;font-size:11px;color:var(--fg-2)">shadow-none</div>
+      <div style="background:white;padding:12px 14px;box-shadow:0 1px 2px rgba(28,20,16,0.05);border-radius:2px;font-size:11px;color:var(--fg-2)">shadow-xs</div>
+      <div style="background:white;padding:12px 14px;box-shadow:0 1px 4px rgba(28,20,16,0.08);border-radius:2px;font-size:11px;color:var(--fg-2)">shadow-sm</div>
+      <div style="background:white;padding:12px 14px;box-shadow:0 4px 12px rgba(28,20,16,0.10);border-radius:2px;font-size:11px;color:var(--fg-2)">shadow-md</div>
+      <div style="background:white;padding:12px 14px;box-shadow:0 8px 24px rgba(28,20,16,0.12);border-radius:2px;font-size:11px;color:var(--fg-2)">shadow-lg</div>
+    </div>
+  </div>
+</body>
+</html>

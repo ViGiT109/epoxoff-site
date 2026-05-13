@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; background: var(--bg-base); padding: 20px 24px; font-family: var(--font-body); }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .token { display: flex; align-items: center; gap: 10px; padding: 8px 10px; background: white; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); }
+  .dot { width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.08); }
+  .key { font-size: 11px; font-weight: 500; color: var(--fg-1); }
+  .val { font-size: 10px; font-family: var(--font-mono); color: var(--fg-3); }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="token"><div class="dot" style="background:var(--bg-base)"></div><div><div class="key">bg-base</div><div class="val">stone-50</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--bg-subtle)"></div><div><div class="key">bg-subtle</div><div class="val">stone-100</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--bg-muted)"></div><div><div class="key">bg-muted</div><div class="val">stone-150</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--bg-inverse)"></div><div><div class="key">bg-inverse</div><div class="val">stone-900</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--fg-1)"></div><div><div class="key">fg-1</div><div class="val">stone-900</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--fg-2)"></div><div><div class="key">fg-2</div><div class="val">stone-700</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--fg-3)"></div><div><div class="key">fg-3</div><div class="val">stone-500</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--fg-inverse)"></div><div><div class="key">fg-inverse</div><div class="val">stone-50</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--fg-accent)"></div><div><div class="key">fg-accent</div><div class="val">terra-500</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--border-default)"></div><div><div class="key">border</div><div class="val">stone-200</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--interactive-default)"></div><div><div class="key">interactive</div><div class="val">terra-500</div></div></div>
+  <div class="token"><div class="dot" style="background:var(--success)"></div><div><div class="key">success</div><div class="val">#4A7C59</div></div></div>
+</div>
+</body>
+</html>

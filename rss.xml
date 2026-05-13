@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Epoxoff — профессиональная укладка плитки и эпоксидная затирка</title>
+  <link>https://epoxoff.ru/</link>
+  <description>Статьи об эпоксидной затирке, удалении эпоксидки, укладке плитки. Мастер Владимир, Нижний Новгород.</description>
+  <language>ru</language>
+  <atom:link href="https://epoxoff.ru/rss.xml" rel="self" type="application/rss+xml"/>
+  <!-- CONTENT-AGENT: добавляйте новые <item> ниже этой строки -->
+</channel>
+</rss>
